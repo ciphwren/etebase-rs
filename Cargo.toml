@@ -1,8 +1,8 @@
 [package]
-name = "etebase"
+name = "ciphwren-etebase"
 description = "A Rust client library for Etebase"
-homepage = "https://github.com/nikossvnk/etebase-rs/"
-repository = "https://github.com/nikossvnk/etebase-rs/"
+homepage = "https://github.com/ciphwren/etebase-rs/"
+repository = "https://github.com/ciphwren/etebase-rs/"
 version = "0.6.1"
 authors = ["Tom Hacohen <tom@stosb.com>"]
 edition = "2018"
@@ -20,6 +20,7 @@ include = [
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 [lib]
+name = "etebase"
 crate-type = ["lib"]
 
 [dependencies]
